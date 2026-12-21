@@ -8,3 +8,5 @@ fp-info-cache
 .mcp-backups/
 # Python
 __pycache__/
+# KiCad local history (its own git repo)
+.history/
