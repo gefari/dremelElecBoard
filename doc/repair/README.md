@@ -14,6 +14,8 @@
 
 The reverse-engineered schematic is in [`../../schematics/`](../../schematics/), the board photos
 in [`../imgs/`](../imgs/) and the datasheets in [`../datasheet/`](../datasheet/).
+[`block-schematic.html`](block-schematic.html) is the interactive block-level schematic with the
+troubleshooting tables; download it and open it in a browser.
 
 ## The board
 
