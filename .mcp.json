@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kicad-sch": {
+      "command": "python",
+      "args": ["kicad_mcp/server.py"],
+      "env": {
+        "KICAD_SCH": "schematics/DremelElecBoard.kicad_sch"
+      }
+    }
+  }
+}
