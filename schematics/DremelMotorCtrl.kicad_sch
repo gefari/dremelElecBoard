@@ -5,7 +5,7 @@
 	(uuid "ec1a215f-ddb0-434f-b8f1-b218adfadd3d")
 	(paper "A4")
 	(title_block
-		(title "AC Motor Speed & Load Control")
+		(title "Dremel Motor Control")
 		(date "2026-12-18")
 		(rev "A")
 	)
