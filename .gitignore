@@ -10,3 +10,5 @@ fp-info-cache
 __pycache__/
 # KiCad local history (its own git repo)
 .history/
+# kicad-sch MCP server (separate repo: gefari/kicad_mcp)
+kicad_mcp/
