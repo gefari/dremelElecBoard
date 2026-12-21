@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Dremel Motor Control")
-		(date "2026-12-18")
+		(date "2026-12-21")
 		(rev "A")
 	)
 	(lib_symbols
