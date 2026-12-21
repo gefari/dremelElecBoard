@@ -4,7 +4,7 @@
       "command": "python",
       "args": ["kicad_mcp/server.py"],
       "env": {
-        "KICAD_SCH": "schematics/DremelElecBoard.kicad_sch"
+        "KICAD_SCH": "schematics/ACMotorSpeed&LoadControl.kicad_sch"
       }
     }
   }
