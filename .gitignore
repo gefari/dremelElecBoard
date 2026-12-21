@@ -1,0 +1,10 @@
+# KiCad local/temporary files
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+fp-info-cache
+# kicad-sch MCP backups
+.mcp-backups/
+# Python
+__pycache__/
