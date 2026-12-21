@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "ACMotorControl")(type "KiCad")(uri "${KIPRJMOD}/ACMotorControl.kicad_sym")(options "")(descr "Project symbols"))
+	(lib (name "DremelMotorCtrl")(type "KiCad")(uri "${KIPRJMOD}/DremelMotorCtrl.kicad_sym")(options "")(descr "Project symbols"))
 )

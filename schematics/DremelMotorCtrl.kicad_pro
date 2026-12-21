@@ -257,7 +257,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ACMotorSpeed&LoadControl.kicad_pro",
+    "filename": "DremelMotorCtrl.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -420,8 +420,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ACMotorSpeed&LoadControl.kicad_sch",
-        "name": "ACMotorSpeed&LoadControl",
+        "filename": "DremelMotorCtrl.kicad_sch",
+        "name": "DremelMotorCtrl",
         "uuid": "ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
       }
     ],
@@ -431,7 +431,7 @@
   "sheets": [
     [
       "ec1a215f-ddb0-434f-b8f1-b218adfadd3d",
-      "ACMotorSpeed&LoadControl"
+      "DremelMotorCtrl"
     ]
   ],
   "text_variables": {},

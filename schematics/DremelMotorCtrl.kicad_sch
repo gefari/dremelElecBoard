@@ -10,7 +10,7 @@
 		(rev "A")
 	)
 	(lib_symbols
-		(symbol "ACMotorControl:U2008B"
+		(symbol "DremelMotorCtrl:U2008B"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2480,7 +2480,7 @@
 		(uuid "ea55e5ea-8951-464b-a3ec-28056e69d638")
 	)
 	(symbol
-		(lib_id "ACMotorControl:U2008B")
+		(lib_id "DremelMotorCtrl:U2008B")
 		(at 127 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -2570,7 +2570,7 @@
 			(uuid "821c2183-fa39-40ef-b9df-3cb0a622af47")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "IC1")
 					(unit 1)
@@ -2652,7 +2652,7 @@
 			(uuid "754caf05-7e91-4f9b-82a3-5e1cad33d14a")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "R16")
 					(unit 1)
@@ -2731,7 +2731,7 @@
 			(uuid "7f00de27-6968-40d3-a50c-df8dc3957ae3")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "D6")
 					(unit 1)
@@ -2810,7 +2810,7 @@
 			(uuid "02f7633e-7989-457c-b6d7-44724e337b51")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "L2")
 					(unit 1)
@@ -2889,7 +2889,7 @@
 			(uuid "daa54017-1828-4d5c-99df-4faec51ceac3")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "L1")
 					(unit 1)
@@ -2993,7 +2993,7 @@
 			(uuid "4e7dfad7-e65a-4787-89c4-481b7860f229")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "D12")
 					(unit 1)
@@ -3074,7 +3074,7 @@
 			(uuid "980e0db2-5f4a-4a43-9168-973e4640fa0f")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "J1")
 					(unit 1)
@@ -3158,7 +3158,7 @@
 			(uuid "c931a0de-ad6c-48b3-bb51-95ce9b4e3612")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "U1")
 					(unit 1)
@@ -3239,7 +3239,7 @@
 			(uuid "0898fcbf-ed02-49ac-818d-d059f3aefb2b")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "C1")
 					(unit 1)
@@ -3343,7 +3343,7 @@
 			(uuid "bcec8870-bd4a-4e6f-8b15-d035f5ed1ff0")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "D11")
 					(unit 1)
@@ -3425,7 +3425,7 @@
 			(uuid "caf22bae-5786-4fd1-9994-15925b71fa14")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "R2")
 					(unit 1)
@@ -3504,7 +3504,7 @@
 			(uuid "a2d8acf7-eb90-4e27-9a74-ea7675972c88")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "R1")
 					(unit 1)
@@ -3585,7 +3585,7 @@
 			(uuid "eaa9222b-048d-422b-801b-9ba9587139d0")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "C2")
 					(unit 1)
@@ -3664,7 +3664,7 @@
 			(uuid "89821bd8-f1f3-4260-9b91-49638217c11f")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "SW1")
 					(unit 1)
@@ -3748,7 +3748,7 @@
 			(uuid "303e0f48-6b22-4373-9b88-b940194cc4f8")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "J2")
 					(unit 1)
@@ -3830,7 +3830,7 @@
 			(uuid "86176ddd-54da-46f7-90af-256eb70c3168")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "RA1")
 					(unit 1)
@@ -3909,7 +3909,7 @@
 			(uuid "62fb141a-115a-44ce-8101-52488bd98df9")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "R35")
 					(unit 1)
@@ -3988,7 +3988,7 @@
 			(uuid "389bd0c5-8dd5-492c-80b7-71033b7389a1")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "R2")
 					(unit 1)
@@ -4070,7 +4070,7 @@
 			(uuid "14a9b619-1b73-4d70-835b-a957e58664cd")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "R5")
 					(unit 1)
@@ -4152,7 +4152,7 @@
 			(uuid "0eea433f-c02c-491c-b0a5-a952f98e7d00")
 		)
 		(instances
-			(project "ACMotorSpeed&LoadControl"
+			(project "DremelMotorCtrl"
 				(path "/ec1a215f-ddb0-434f-b8f1-b218adfadd3d"
 					(reference "C2")
 					(unit 1)
